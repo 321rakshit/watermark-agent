@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: watermark-agent
+    runtime: docker
+    plan: free
+    region: singapore  # closest free region to India
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 8080
